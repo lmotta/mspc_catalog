@@ -1,0 +1,42 @@
+[general]
+name:MS Planetary Compute Catalog
+description:Plugin to obtain satellite images provided by the Microsoft Planetary Compute,
+            through a query by a spatial extent and a date range.
+about:This plugin allows users to query and retrieve satellite scene mosaics
+       by defining the collection of interest, a spatial extent, and a date range.
+
+       The images are provided by the Microsoft Planetary Compute, the plugin retrieves
+       them in Cloud Optimized GeoTIFF (COG) format.
+
+       The plugin searches the Landsat and Sentinel-2 collections.
+
+       This plugin is part of the OSGeo Brazil initiative.
+
+
+       Documentation:
+       <a href="https://raw.githubusercontent.com/lmotta/mspc_catalog/refs/heads/main/doc/mspc_catalog_en.pdf">English</a>
+       <a href="https://raw.githubusercontent.com/lmotta/mspc_catalog/refs/heads/main/doc/mspc_catalog_pt.pdf">Portuguese<mmspc
+       <a href="https://raw.githubusercontent.com/lmotta/mspc_catalog/refs/heads/main/doc/mspc_catalog_es.pdf">Spanish<mmspc
+
+
+author:Luiz Motta
+email:motta.luiz@gmail.com
+
+version:0.1
+qgisMinimumVersion:3.40
+
+experimental:True
+deprecated:False
+
+icon:./resources/mspc_catalog.svg
+tags:Microsoft Planetary Compute, Satellite images, Catalog
+
+#category:Web
+
+homepage:https://github.com/lmotta/mspc_catalog/wiki
+tracker:https://github.com/lmotta/mspc_catalog/issues
+repository:https://github.com/lmotta/mspc_catalog
+
+changelog:
+     - 0.1 (2025-10-31)
+     Started

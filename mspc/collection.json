@@ -1,0 +1,28 @@
+{
+    "Sentinel 2": {
+        "id": "sentinel-2-l2a",
+        "spatial_res_composite": {
+            "10x10": ["B04", "B03", "B02"],
+            "20x20": ["B05", "B06", "B07"],
+            "60x60": ["B01", "B09"]
+        },
+        "spatial_res": "gsd",
+        "band_list": "eo:bands",
+        "created": "s2:generation_time",
+        "name": "s2:product_uri",
+        "orbit_id": 4,
+        "nodata": 0
+    },
+    "Landsat 2": {
+        "id": "landsat-c2-l2",
+        "spatial_res_composite": {
+            "30x30": ["red", "green", "blue"]
+        },
+        "spatial_res": "raster:bands,spatial_resolution",
+        "band_list": "raster:bands",
+        "created": "created",
+        "name": "landsat:scene_id",
+        "orbit_id": 3,
+        "orbit_len": 3
+    }
+}

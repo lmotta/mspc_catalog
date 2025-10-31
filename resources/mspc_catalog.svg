@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="24" height="24"
+     fill="none" stroke-linecap="round" stroke-linejoin="round"
+     role="img" aria-label="Consultar cubo de dados (satélite)">
+  <title>Consultar cubo de dados (satélite)</title>
+
+  <!-- Globo com predominância azul Microsoft à esquerda -->
+  <g stroke-width="1.1" opacity="0.9" transform="translate(0.5,1)">
+    <!-- Lado esquerdo (azul predominante, com toque laranja) -->
+    <path d="M3 12h9" stroke="#0078D4"/>              <!-- equador esquerdo -->
+    <path d="M5.5 8c5 2 6.5 2 9 0" stroke="#0078D4"/> <!-- paralelo superior esquerdo -->
+    <path d="M5.5 16c5-2 6.5-2 9 0" stroke="#0078D4"/> <!-- paralelo inferior esquerdo -->
+    <path d="M12 3c-3 3-3 15 0 18" stroke="#F25022"/>  <!-- meridiano esquerdo com toque laranja -->
+    <circle cx="12" cy="12" r="9" stroke="url(#msGradientLeft)"/> <!-- contorno colorido -->
+    
+    <!-- Lado direito (cores originais) -->
+    <path d="M12 3c3 3 3 15 0 18" stroke="#888"/>
+    <path d="M12 12h9" stroke="#888"/>
+    <path d="M14.5 8c2.5 1 4.5 1 7 0" stroke="#888"/>
+    <path d="M14.5 16c2.5-1 4.5-1 7 0" stroke="#888"/>
+  </g>
+
+  <!-- Gradiente azul predominante -->
+  <defs>
+    <linearGradient id="msGradientLeft" x1="3" y1="12" x2="12" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0078D4"/>
+      <stop offset="60%" stop-color="#0078D4"/>
+      <stop offset="100%" stop-color="#F25022"/>
+    </linearGradient>
+
+    <clipPath id="lensClip">
+      <circle cx="17.5" cy="16.5" r="5"/>
+    </clipPath>
+  </defs>
+
+  <!-- Lupa -->
+  <g stroke="currentColor" stroke-width="2">
+    <circle cx="17.5" cy="16.5" r="5"/>
+    <path d="M20.8 19.8 L23 22"/>
+  </g>
+
+  <!-- Grade dentro da lente -->
+  <g clip-path="url(#lensClip)" stroke="currentColor" stroke-width="1.4">
+    <path d="M17.5 11.5 V 21.5"/>
+    <path d="M12.5 16.5 H 22.5"/>
+  </g>
+</svg>
