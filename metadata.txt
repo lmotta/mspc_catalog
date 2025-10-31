@@ -15,8 +15,8 @@ about:This plugin allows users to query and retrieve satellite scene mosaics
 
        Documentation:
        <a href="https://raw.githubusercontent.com/lmotta/mspc_catalog/refs/heads/main/doc/mspc_catalog_en.pdf">English</a>
-       <a href="https://raw.githubusercontent.com/lmotta/mspc_catalog/refs/heads/main/doc/mspc_catalog_pt.pdf">Portuguese<mmspc
-       <a href="https://raw.githubusercontent.com/lmotta/mspc_catalog/refs/heads/main/doc/mspc_catalog_es.pdf">Spanish<mmspc
+       <a href="https://raw.githubusercontent.com/lmotta/mspc_catalog/refs/heads/main/doc/mspc_catalog_pt.pdf">Portuguese</a>
+       <a href="https://raw.githubusercontent.com/lmotta/mspc_catalog/refs/heads/main/doc/mspc_catalog_es.pdf">Spanish</a>
 
 
 author:Luiz Motta
